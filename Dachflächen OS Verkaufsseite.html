@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dachflächen OS — Finde die besten Solar-Dächer in deiner Region</title>
+<link rel="stylesheet" href="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/tokens/colors.css">
+<link rel="stylesheet" href="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/tokens/typography.css">
+<link rel="stylesheet" href="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/styles.css">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--base);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-weight:300;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  a{color:inherit}
+  #root{min-height:100vh}
+
+  /* ---- Hero animations ---- */
+  @keyframes heroScan{
+    0%{transform:translateX(-30%);opacity:0}
+    8%{opacity:1}
+    92%{opacity:1}
+    100%{transform:translateX(560%);opacity:0}
+  }
+  @keyframes roofReveal{
+    0%,12%{opacity:0;transform:scale(.82)}
+    22%{opacity:1;transform:scale(1.05)}
+    30%,100%{opacity:1;transform:scale(1)}
+  }
+  @keyframes pinPop{
+    0%,30%{opacity:0;transform:translateY(8px) scale(.7)}
+    40%{opacity:1;transform:translateY(0) scale(1.08)}
+    48%,100%{opacity:1;transform:translateY(0) scale(1)}
+  }
+  @keyframes heroScanOnce{0%{left:-12%;opacity:0}7%{opacity:1}93%{opacity:1}100%{left:104%;opacity:0}}
+  @keyframes pbSlide{0%{left:8px;opacity:0}18%{opacity:1}82%{opacity:1}100%{left:calc(100% - 16px);opacity:0}}
+  @keyframes pbFall{0%{transform:translateY(-10px);opacity:0}22%{opacity:1}100%{transform:translateY(30px);opacity:0}}
+  @keyframes pbDrain{0%{width:86%}100%{width:18%}}
+  @keyframes pbFlat{0%{left:8px}100%{left:calc(100% - 14px)}}
+  @keyframes pbRise{0%{stroke-dashoffset:380}100%{stroke-dashoffset:0}}
+  @keyframes pbPulse{0%,100%{opacity:.45;transform:scale(1)}50%{opacity:1;transform:scale(1.2)}}
+  .pb-slide{animation:pbSlide 2.8s ease-in-out infinite}
+  .pb-fall{animation:pbFall 2.2s ease-in infinite}
+  .pb-drain{animation:pbDrain 3s ease-in-out infinite alternate}
+  .pb-flat{animation:pbFlat 3.4s linear infinite}
+  .pb-rise{animation:pbRise 3.2s ease-out infinite}
+  .pb-pulse{animation:pbPulse 2.2s ease-in-out infinite}
+  @keyframes pbFlame{0%,100%{transform:scaleY(.8);opacity:.72}50%{transform:scaleY(1.14);opacity:1}}
+  @keyframes pbFlow{to{stroke-dashoffset:-24}}
+  .pb-flame{animation:pbFlame 1.05s ease-in-out infinite;transform-origin:bottom center}
+  .pb-flame.d2{animation-duration:1.35s;animation-delay:.2s}
+  .pb-flame.d3{animation-duration:.85s;animation-delay:.45s}
+  .pb-flow{stroke-dasharray:6 6;animation:pbFlow 1s linear infinite}
+  @keyframes pbAppearLoop{0%{opacity:0;transform:scale(.3)}7%{opacity:1;transform:scale(1.1)}11%{transform:scale(1)}90%{opacity:1;transform:scale(1)}97%{opacity:0;transform:scale(.3)}100%{opacity:0;transform:scale(.3)}}
+  .pb-appear{transform-box:fill-box;transform-origin:center}
+  @keyframes pbBillWhole{0%{transform:translateX(-190%);opacity:0}16%{transform:translateX(0);opacity:1}42%{transform:translateX(0);opacity:1}47%{opacity:0}100%{transform:translateX(0);opacity:0}}
+  @keyframes pbBillP1{0%,44%{opacity:0;transform:translate(0,0) rotate(0)}47%{opacity:1;transform:translate(0,0) rotate(-6deg)}82%,100%{opacity:0;transform:translate(-16px,66px) rotate(-40deg)}}
+  @keyframes pbBillP2{0%,44%{opacity:0;transform:translate(0,0) rotate(0)}47%{opacity:1;transform:translate(0,0) rotate(6deg)}82%,100%{opacity:0;transform:translate(18px,74px) rotate(36deg)}}
+  @keyframes pbBypass{0%{transform:translateY(-8px);opacity:0}14%{opacity:1}86%{opacity:1}100%{transform:translateY(118px);opacity:0}}
+  .burn-c{position:absolute;transform:translate(-50%,-50%)}
+  .burn-note{width:62px;height:32px;border-radius:5px;background:var(--surface-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--font-display);color:var(--gold-d);font-size:16px}
+  .burn-whole{}
+  .burn-piece{width:31px;height:34px;border-radius:4px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden;position:relative;opacity:0}
+  .burn-half{position:absolute;top:0;width:60px;height:32px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);color:var(--gold-d);font-size:16px}
+  .burn-p1 .burn-half{left:0}
+  .burn-p2 .burn-half{left:-29px}
+  .pb-bypass{opacity:0}
+  .pcard .pb-flow{stroke-dasharray:6 6;animation:none}
+  .pcard:hover .pb-appear{animation:pbAppearLoop 5s ease-in-out infinite}
+  .pcard:hover .pb-flow{animation:pbFlow 1s linear infinite}
+  .pcard:hover .burn-whole{animation:pbBillWhole 6s ease-in-out infinite}
+  .pcard:hover .burn-p1{animation:pbBillP1 6s ease-in-out infinite}
+  .pcard:hover .burn-p2{animation:pbBillP2 6s ease-in-out infinite}
+  .pcard:hover .pb-bypass{animation:pbBypass 2.3s ease-in infinite}
+  @keyframes leadArrow{0%{opacity:0;transform:scale(.2)}6%{opacity:1;transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.2)}}
+  @keyframes leadBubble{0%,9%{opacity:0;transform:scale(.2)}15%{opacity:1;transform:scale(1.14)}19%{transform:scale(1)}88%{opacity:1;transform:scale(1)}96%,100%{opacity:0;transform:scale(.2)}}
+  .lead-arrow,.lead-bubble{transform-box:fill-box;transform-origin:center}
+  .pcard:hover .lead-arrow{animation:leadArrow 9s ease-in-out infinite}
+  .pcard:hover .lead-bubble{animation:leadBubble 9s ease-in-out infinite}
+  @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  @keyframes glowPulse{0%,100%{opacity:.55}50%{opacity:.95}}
+  @keyframes gridDrift{0%{background-position:0 0}100%{background-position:34px 34px}}
+  .hero-scanbeam{animation:heroScan 5.4s cubic-bezier(.4,0,.2,1) infinite}
+  .hero-roof{animation:roofReveal 5.4s ease-in-out infinite}
+  .hero-pin{animation:pinPop 5.4s ease-in-out infinite}
+  .hero-float{animation:floatY 6s ease-in-out infinite}
+  .hero-glow{animation:glowPulse 6s ease-in-out infinite}
+  @media (prefers-reduced-motion: reduce){
+    .hero-scanbeam,.hero-roof,.hero-pin,.hero-float,.hero-glow,.pb-slide,.pb-fall,.pb-drain,.pb-flat,.pb-rise,.pb-pulse,.pb-flame,.pb-flow,.pb-appear,.burn-whole,.burn-p1,.burn-p2,.pb-bypass{animation:none}
+    .pb-appear{opacity:1}
+    .hero-roof,.hero-pin{opacity:1}
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script src="_ds/dachfl-chen-os-design-system-9ae4b5e0-bfae-429c-8c56-ec0058b7baa1/_ds_bundle.js"></script>
+<script type="text/babel" data-presets="react" src="sections.jsx"></script>
+</body>
+</html>

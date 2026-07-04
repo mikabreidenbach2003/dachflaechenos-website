@@ -1,0 +1,40 @@
+/* ============================================================
+   Dachflächen OS — Typografie
+   Zwei Schriften, klare Rollen:
+   · Playfair Display 500 → Display + große Kennzahlen (Wertgutachten-Look)
+   · DM Sans 300/400/500/600 → Fließtext, Labels, Buttons, Chrome
+   ============================================================ */
+:root {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", -apple-system, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Gewichte */
+  --fw-light: 300;    /* @kind font */
+  --fw-regular: 400;  /* @kind font */
+  --fw-medium: 500;   /* @kind font */
+  --fw-semibold: 600; /* @kind font */
+
+  /* Größen (aus der App abgeleitet) */
+  --fs-eyebrow: 10px;
+  --fs-micro: 9px;    /* Karten-Label, uppercase */
+  --fs-caption: 11px;
+  --fs-sm: 12.5px;
+  --fs-body: 14px;
+  --fs-lead: 15px;
+  --fs-h3: 20px;
+  --fs-h2: 24px;
+  --fs-num: 26px;     /* StatCard-Zahl */
+  --fs-h1: 44px;
+  --fs-display: 38px; /* große Kennzahl */
+
+  /* Zeilenhöhen */
+  --lh-tight: 1.1;    /* @kind font */
+  --lh-snug: 1.08;    /* @kind font */
+  --lh-body: 1.6;     /* @kind font */
+
+  /* Laufweiten */
+  --ls-display: -.015em;
+  --ls-eyebrow: .24em;  /* Eyebrow */
+  --ls-label: .12em;    /* Karten-Label uppercase */
+}

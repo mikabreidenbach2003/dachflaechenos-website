@@ -1,0 +1,9 @@
+/* ============================================================
+   Dachflächen OS — Design-System Entry Point
+   Nur @import-Zeilen. Diese eine Datei einbinden, um Tokens +
+   Fonts in jede neue Fläche (Portal, Funnel, Mails) zu holen.
+   ============================================================ */
+@import "tokens/fonts.css";
+@import "tokens/colors.css";
+@import "tokens/typography.css";
+@import "tokens/spacing.css";

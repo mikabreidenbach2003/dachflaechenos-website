@@ -1,0 +1,7 @@
+/* ============================================================
+   Dachflächen OS — Webfonts
+   DM Sans (300/400/500/600) · Playfair Display (500, roman + italic)
+   Geladen über Google Fonts CDN. Die @font-face-Regeln kommen aus
+   der importierten Google-CSS; Ersatz durch lokale Dateien möglich.
+   ============================================================ */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap");

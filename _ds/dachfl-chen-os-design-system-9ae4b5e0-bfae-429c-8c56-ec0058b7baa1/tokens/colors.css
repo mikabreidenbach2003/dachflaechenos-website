@@ -1,0 +1,75 @@
+/* ============================================================
+   Dachflächen OS — Farben (Colors)
+   1:1 aus der App. Drei Rollen, eine Bedeutung:
+   Gold = höchster Wert · Petrol-Blau = Aktion/Standard · Navy = Struktur.
+   Immer var(--…) statt Hex hart-kodieren.
+   ============================================================ */
+:root,
+[data-theme="light"] {
+  /* Flächen & Linien */
+  --base: #e3e9f2;        /* App-Hintergrund */
+  --surface: #ffffff;     /* Karten */
+  --surface-2: #eef3f9;   /* Sekundärfläche */
+  --line: rgba(26, 48, 80, .13); /* Ränder */
+
+  /* Text */
+  --ink: #1a3050;         /* Text */
+  --ink-dim: rgba(26, 48, 80, .56); /* Text gedimmt */
+  --off: #e8edf5;         /* Text auf dunkel */
+
+  /* Akzente */
+  --blue: #57a4cc;        /* Aktion / Standard */
+  --blue-l: #79bcd9;      /* Blau hell */
+  --gold: #c8a84b;        /* Wert / Signatur */
+  --gold-d: #9a7f2e;      /* Gold dunkel */
+  --patina: #3f8fbf;      /* Patina */
+  --clay: #b7942f;        /* Clay */
+
+  /* Navy (Struktur) */
+  --navy: #0b1628;
+  --navy-1: #0f1e36;
+  --navy-2: #162844;
+
+  /* ---- Semantische Aliase ---- */
+  --bg-app: var(--base);
+  --surface-card: var(--surface);
+  --surface-sunken: var(--surface-2);
+  --border-default: var(--line);
+  --text-body: var(--ink);
+  --text-muted: var(--ink-dim);
+  --text-on-dark: var(--off);
+  --accent-action: var(--blue);      /* Links, aktive Zustände, Tags, Slider */
+  --accent-value: var(--gold);       /* das Wertvollste — sparsam */
+  --accent-value-ink: var(--gold-d); /* Gold auf hellem Grund lesbar */
+  --structure: var(--navy-1);        /* Sidebar, Primär-Button, Scrim */
+
+  /* Score-Skala Stützpunkte (grau-blau → petrol → gold) */
+  --score-lo: #8fb0c4;
+  --score-mid: #57a4cc;
+  --score-hi: #c8a84b;
+}
+
+[data-theme="dark"] {
+  --base: #0b1628;
+  --surface: #0f1e36;
+  --surface-2: #162844;
+  --line: rgba(121, 188, 217, .16);
+
+  --ink: #e8edf5;
+  --ink-dim: rgba(232, 237, 245, .60);
+  --off: #e8edf5;
+
+  --blue: #79bcd9;
+  --blue-l: #9fcfe6;
+  --gold: #c8a84b;
+  --gold-d: #d8bd6a;
+  --patina: #79bcd9;
+  --clay: #c8a84b;
+
+  --navy: #0b1628;
+  --navy-1: #0f1e36;
+  --navy-2: #162844;
+
+  --accent-value-ink: var(--gold-d);
+  --structure: var(--navy-2);
+}
