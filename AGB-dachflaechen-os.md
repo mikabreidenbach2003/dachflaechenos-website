@@ -1,7 +1,7 @@
 # ALLGEMEINE GESCHÄFTSBEDINGUNGEN (AGB) — DachflächenOS
 
 Anbieter: I.P.S Service GmbH · Angebot „DachflächenOS" (https://dachflaechen-os.de)
-Stand des Entwurfs: 4. Juli 2026
+Stand: 4. Juli 2026
 
 ---
 
@@ -191,7 +191,6 @@ sie vertraulich.
 (4) Bei einem erheblichen oder wiederholten Verstoß gegen Absatz 2 ist der Anbieter berechtigt,
 den Lizenzschlüssel zu sperren und den Vertrag außerordentlich zu kündigen. Weitergehende
 Ansprüche (insbesondere auf Unterlassung und Schadensersatz) bleiben unberührt.
-**[Optional: Vertragsstrafenregelung — Höhe/Ausgestaltung durch Anwalt.]**
 
 ## § 10 Besondere Bedingungen für das gehostete Paket (Hosted)
 
@@ -260,7 +259,7 @@ stehen dem Kunden die gesetzlichen Rechte zu.
 
 (4) Die Verjährungsfrist für Mängelansprüche gegenüber Unternehmern beträgt **zwölf (12) Monate**
 ab Bereitstellung. Dies gilt nicht für Schadensersatzansprüche nach § 16 Abs. 1 sowie in Fällen
-der Arglist. **[Zulässigkeit anwaltlich bestätigen.]**
+der Arglist.
 
 ## § 15 Verfügbarkeit, Support, Aktualisierungen
 
@@ -300,7 +299,7 @@ gesetzlichen Vertreter des Anbieters.
 Soweit der Anbieter ein Empfehlungsprogramm anbietet, gelten hierfür die jeweils gesondert
 bereitgestellten Teilnahmebedingungen. Prämien werden erst nach Ablauf etwaiger Rückgabe- bzw.
 Rückabwicklungsfristen ausgezahlt; bei Rückabwicklung des vermittelten Kaufs entfällt der
-Prämienanspruch. **[Ggf. eigene Teilnahmebedingungen erstellen.]**
+Prämienanspruch.
 
 ## § 18 Aufrechnung und Zurückbehaltung
 
@@ -329,8 +328,3 @@ allgemeinen Gerichtsstand des Kunden zu klagen.
 
 (4) Sollten einzelne Bestimmungen dieser AGB unwirksam sein oder werden, bleibt die Wirksamkeit
 der übrigen Bestimmungen unberührt.
-
----
-
-*Ende des Entwurfs. Vor Verwendung anwaltlich prüfen und freigeben. Die mit [ ] markierten
-Stellen sowie die Hinweise am Dokumentanfang sind vor Freigabe zu entscheiden.*

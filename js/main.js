@@ -229,6 +229,48 @@
     });
   }
 
+  /* ---------------- Referenz-Badges · leichte Scroll-Parallax ---------------- */
+  /* Logo bleibt flach; die Badges wandern beim Scrollen nur minimal mit. */
+  const mqRefDesktop = window.matchMedia && window.matchMedia("(min-width: 681px)");
+  if (mqRefDesktop && !reduced) {
+    const FACTORS = { "refbadge--a": 20, "refbadge--b": -14, "refbadge--c": 11 };
+    const items = [];
+    document.querySelectorAll(".refcard").forEach((card) => {
+      card.querySelectorAll(".refbadge").forEach((badge) => {
+        let f = 0;
+        for (const cls in FACTORS) if (badge.classList.contains(cls)) f = FACTORS[cls];
+        items.push({ card: card, badge: badge, f: f });
+      });
+    });
+
+    let raf = 0;
+    function update() {
+      raf = 0;
+      if (!mqRefDesktop.matches) return;
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      items.forEach((it) => {
+        const r = it.card.getBoundingClientRect();
+        const center = r.top + r.height / 2;
+        let p = (center - vh / 2) / vh;               // ~ -1 … 1 beim Durchscrollen
+        p = Math.max(-1, Math.min(1, p));
+        it.badge.style.transform = "translateY(" + (p * it.f).toFixed(1) + "px)";
+      });
+    }
+    function schedule() { if (!raf) raf = requestAnimationFrame(update); }
+
+    if (items.length) {
+      window.addEventListener("scroll", schedule, { passive: true });
+      window.addEventListener("resize", schedule, { passive: true });
+      if (mqRefDesktop.addEventListener) {
+        mqRefDesktop.addEventListener("change", (e) => {
+          if (!e.matches) items.forEach((it) => { it.badge.style.transform = ""; });
+          else schedule();
+        });
+      }
+      update();
+    }
+  }
+
   /* ---------------- Footer year ---------------- */
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();

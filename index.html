@@ -13,6 +13,12 @@
 <meta property="og:url" content="https://dachflaechen-os.de">
 <link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -35,6 +41,7 @@
         <a href="#module">Module</a>
         <a href="#referenzen">Referenzen</a>
         <a href="#faq">Fragen</a>
+        <a href="#kontakt">Kontakt</a>
         <a class="btn btn--gold btn--md topbar__nav-cta" href="#demo">Demo-Termin sichern</a>
       </nav>
       <a class="btn btn--gold btn--sm topbar__cta" href="#demo">Demo-Termin sichern</a>
@@ -223,10 +230,14 @@
       <p class="sec-intro">Region eingeben, Scan starten — die KI bewertet jedes Dach und zeigt dir, wo der nächste Auftrag steckt.</p>
     </div>
     <div class="split">
-      <div class="video-ph">
-        <div class="video-ph__play"><div class="video-ph__btn"><svg width="24" height="26" viewBox="0 0 20 22" fill="#0b1628"><path d="M2 2v18l16-9z"/></svg></div></div>
-        <div class="video-ph__tag"><span class="ph-tag">Demo-Video · Platzhalter</span></div>
-        <div class="video-ph__cap"><span class="scan__status-dot"></span><span>Scanner in Aktion · 90 Sekunden</span></div>
+      <div class="video-demo">
+        <video class="video-demo__el" controls preload="metadata" playsinline
+               poster="assets/demo-poster.jpg" width="1600" height="900">
+          <source src="assets/demo-dachflaechen-os.mp4" type="video/mp4">
+          Dein Browser kann dieses Video nicht abspielen.
+          <a href="assets/demo-dachflaechen-os.mp4">Demo-Video herunterladen</a>.
+        </video>
+        <div class="video-demo__cap"><span class="scan__status-dot"></span><span>Der Scanner in Aktion · Demo</span></div>
       </div>
       <div class="loesung__points">
         <div class="point">
@@ -250,57 +261,70 @@
 <!-- ============ REFERENZEN ============ -->
 <section class="section--tight bg-surface" id="referenzen" style="border-bottom:1px solid var(--line)">
   <div class="container">
-    <div class="sp-head">
+    <div class="sec-head">
       <span class="eyebrow">Referenzen · Stimmen aus dem Betrieb</span>
-      <span class="ph-tag">Platzhalter · echte O-Töne folgen</span>
+      <h2 class="sec-title">Was Betriebe mit Dachflächen OS erreichen.</h2>
+      <p class="sec-intro">Echte Ergebnisse aus dem Vertriebsalltag — Abschlüsse, Zeiträume und Mehrumsatz, direkt aus den Betrieben.</p>
     </div>
-    <div class="grid-2">
-      <!-- Testimonial 1 -->
-      <div class="testimonial">
-        <div class="testimonial__media">
-          <div class="testimonial__video">
-            <div class="testimonial__play"><div class="testimonial__play-btn"><svg width="20" height="22" viewBox="0 0 20 22" fill="#0b1628"><path d="M2 2v18l16-9z"/></svg></div></div>
-            <div class="testimonial__tag"><span class="ph-tag">Kundenvideo 1</span></div>
-          </div>
-          <div class="numbox-wrap">
-            <div class="numbox-row">
-              <div class="numbox numbox--navy"><div class="numbox__label">Dächer / Scan</div><div class="numbox__value">&gt; 40</div></div>
-              <div class="numbox numbox--gold"><div class="numbox__label">Zeit / Region</div><div class="numbox__value">Minuten</div></div>
+    <div class="refgrid">
+
+      <!-- Referenz 1 — IPS Service -->
+      <article class="refcard">
+        <div class="refcard__stage">
+          <div class="refcard__plate">
+            <div class="refcard__logo">
+              <img src="Referenzen/IPS Service GmbH.png" alt="IPS Service" width="1000" height="438" loading="lazy" decoding="async">
             </div>
+            <span class="refbadge refbadge--gold refbadge--a">1,4&nbsp;Mio&nbsp;€ Mehrumsatz</span>
+            <span class="refbadge refbadge--navy refbadge--b">5&nbsp;Abschlüsse</span>
+            <span class="refbadge refbadge--surface refbadge--c">3&nbsp;Monate</span>
           </div>
         </div>
-        <div class="quote">
-          <div class="quote__mark">&ldquo;</div>
-          <p class="quote__text">Hier steht das freigegebene Kundenzitat — ein konkreter Satz darüber, welches Dach oder welchen Auftrag der Betrieb über Dachflächen OS gefunden hat.</p>
-          <div class="quote__by">
-            <div class="quote__foto">Foto</div>
-            <div class="quote__name"><b>[Vorname]</b> · [Betrieb, Ort]</div>
-          </div>
-        </div>
-      </div>
-      <!-- Testimonial 2 -->
-      <div class="testimonial">
-        <div class="testimonial__media">
-          <div class="testimonial__video">
-            <div class="testimonial__play"><div class="testimonial__play-btn"><svg width="20" height="22" viewBox="0 0 20 22" fill="#0b1628"><path d="M2 2v18l16-9z"/></svg></div></div>
-            <div class="testimonial__tag"><span class="ph-tag">Kundenvideo 2</span></div>
-          </div>
-          <div class="numbox-wrap">
-            <div class="numbox-row">
-              <div class="numbox numbox--navy"><div class="numbox__label">Fläche größtes Dach</div><div class="numbox__value">34.614 m²</div></div>
-              <div class="numbox numbox--gold"><div class="numbox__label">Score</div><div class="numbox__value">81,8</div></div>
+        <blockquote class="quote refcard__quote">
+          <div class="quote__mark" aria-hidden="true">&ldquo;</div>
+          <p class="quote__text">In drei Monaten fünf Abschlüsse über das Tool — und was mich am meisten überrascht hat: Die Angebote gingen deutlich leichter durch, obwohl die Volumen wesentlich höher lagen als sonst. Unterm Strich 1,4&nbsp;Mio.&nbsp;€ Mehrumsatz.</p>
+          <footer class="refcard__by"><span class="refcard__by-dot" aria-hidden="true"></span>IPS Service</footer>
+        </blockquote>
+      </article>
+
+      <!-- Referenz 2 — Pyka Solar -->
+      <article class="refcard">
+        <div class="refcard__stage">
+          <div class="refcard__plate">
+            <div class="refcard__logo">
+              <img src="Referenzen/pyka solar_logo-03.avif" alt="Pyka Solar" width="448" height="105" loading="lazy" decoding="async">
             </div>
+            <span class="refbadge refbadge--gold refbadge--a">2&nbsp;Abschlüsse</span>
+            <span class="refbadge refbadge--navy refbadge--b">in 3&nbsp;Wochen</span>
+            <span class="refbadge refbadge--surface refbadge--c">Logistik&nbsp;+&nbsp;Molkerei</span>
           </div>
         </div>
-        <div class="quote">
-          <div class="quote__mark">&ldquo;</div>
-          <p class="quote__text">Hier steht das freigegebene Kundenzitat — ein konkreter Satz darüber, welches Dach oder welchen Auftrag der Betrieb über Dachflächen OS gefunden hat.</p>
-          <div class="quote__by">
-            <div class="quote__foto">Foto</div>
-            <div class="quote__name"><b>[Vorname]</b> · [Betrieb, Ort]</div>
+        <blockquote class="quote refcard__quote">
+          <div class="quote__mark" aria-hidden="true">&ldquo;</div>
+          <p class="quote__text">Die Einrichtung war super leicht. Mein Außendienst hört von den Betrieben immer wieder, dass die sich noch nie mit Solar beschäftigt haben und ihnen die Stromersparnis gar nicht bewusst war — genau da setzen wir an. In drei Wochen zwei Abschlüsse: ein Logistikzentrum und ein Molkereibetrieb.</p>
+          <footer class="refcard__by"><span class="refcard__by-dot" aria-hidden="true"></span>Pyka Solar</footer>
+        </blockquote>
+      </article>
+
+      <!-- Referenz 3 — Montagetech Rosenheim -->
+      <article class="refcard">
+        <div class="refcard__stage">
+          <div class="refcard__plate">
+            <div class="refcard__logo">
+              <img src="Referenzen/montagetech-rosenheim-web.png" alt="Montagetech Rosenheim" width="560" height="523" loading="lazy" decoding="async">
+            </div>
+            <span class="refbadge refbadge--gold refbadge--a">1&nbsp;Abschluss (1.&nbsp;Monat)</span>
+            <span class="refbadge refbadge--navy refbadge--b">4&nbsp;weitere im Gespräch</span>
+            <span class="refbadge refbadge--surface refbadge--c">volle kWp-Preise</span>
           </div>
         </div>
-      </div>
+        <blockquote class="quote refcard__quote">
+          <div class="quote__mark" aria-hidden="true">&ldquo;</div>
+          <p class="quote__text">Ich gehe überwiegend auf landwirtschaftliche Betriebe. Verglichen mit den gekauften Leads von meinem vorherigen Anbieter sind das Welten — an solche Kunden kommt man sonst gar nicht so leicht ran. Was mir besonders auffällt: Ich habe keine Probleme, meine Preise pro kWp durchzusetzen. Bei Einfamilienhäusern musste ich früher stundenlang diskutieren. Im ersten Monat ein Abschluss, vier weitere sind im Gespräch.</p>
+          <footer class="refcard__by"><span class="refcard__by-dot" aria-hidden="true"></span>Montagetech Rosenheim</footer>
+        </blockquote>
+      </article>
+
     </div>
   </div>
 </section>
@@ -416,7 +440,62 @@
     <h2 class="cta__title">Deine nächsten Aufträge liegen wahrscheinlich schon in deiner Region — du weißt es nur noch nicht.</h2>
     <p class="cta__text">Lass dir in einem kurzen Termin zeigen, wie Dachflächen OS in deiner konkreten Region aussieht — unverbindlich und auf deinen Vertrieb bezogen.</p>
     <div class="cta__actions">
-      <a class="btn btn--gold btn--lg" href="mailto:info@ips-service.com?subject=Demo-Termin%20Dachfl%C3%A4chen%20OS&body=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20unverbindlichen%20Demo-Termin%20zu%20Dachfl%C3%A4chen%20OS.%20Meine%20Region%3A%20">Demo-Termin sichern</a>
+      <a class="btn btn--gold btn--lg" href="mailto:info@dachflaechen-os.de?subject=Demo-Termin%20Dachfl%C3%A4chen%20OS&body=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20einen%20unverbindlichen%20Demo-Termin%20zu%20Dachfl%C3%A4chen%20OS.%20Meine%20Region%3A%20">Demo-Termin sichern</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section class="section bg-surface" id="kontakt" style="border-top:1px solid var(--line)">
+  <div class="container">
+    <div class="contact">
+      <div class="contact__aside">
+        <span class="eyebrow">Kontakt</span>
+        <h2 class="sec-title">Schreib uns — wir melden uns zeitnah.</h2>
+        <p class="sec-intro">Ein paar Zeilen genügen. Sag uns kurz, worum es geht und wo du arbeitest — wir zeigen dir, wie Dachflächen OS in deiner Region aussieht.</p>
+        <ul class="contact__meta">
+          <li>
+            <span class="contact__meta-ic" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <a href="mailto:info@dachflaechen-os.de">info@dachflaechen-os.de</a>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" name="kontakt" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/danke.html">
+        <input type="hidden" name="form-name" value="kontakt">
+        <p hidden><label>Nicht ausfüllen: <input name="bot-field"></label></p>
+
+        <div class="field">
+          <label for="k-name">Name <span class="req" aria-hidden="true">*</span></label>
+          <input id="k-name" name="name" type="text" required autocomplete="name" placeholder="Vor- und Nachname">
+        </div>
+        <div class="field">
+          <label for="k-firma">Firma</label>
+          <input id="k-firma" name="firma" type="text" autocomplete="organization" placeholder="Optional">
+        </div>
+        <div class="field">
+          <label for="k-email">E-Mail <span class="req" aria-hidden="true">*</span></label>
+          <input id="k-email" name="email" type="email" required autocomplete="email" placeholder="name@firma.de">
+        </div>
+        <div class="field">
+          <label for="k-telefon">Telefon</label>
+          <input id="k-telefon" name="telefon" type="tel" autocomplete="tel" placeholder="Optional">
+        </div>
+        <div class="field field--full">
+          <label for="k-nachricht">Nachricht <span class="req" aria-hidden="true">*</span></label>
+          <textarea id="k-nachricht" name="nachricht" rows="5" required placeholder="Deine Region und worum es geht …"></textarea>
+        </div>
+        <div class="field field--full">
+          <label class="checkfield">
+            <input type="checkbox" name="datenschutz" value="ja" required>
+            <span class="checkfield__text">Ich habe die <a href="datenschutz.html">Datenschutzerklärung</a> gelesen und stimme der Verarbeitung meiner Angaben zur Bearbeitung meiner Anfrage zu. <span class="req" aria-hidden="true">*</span></span>
+          </label>
+        </div>
+        <div class="field field--full contact-form__actions">
+          <button type="submit" class="btn btn--gold btn--lg">Anfrage senden</button>
+          <span class="contact-form__note">* Pflichtfelder</span>
+        </div>
+      </form>
     </div>
   </div>
 </section>
@@ -451,9 +530,8 @@
       <div>
         <div class="footer__head">Kontakt</div>
         <div class="footer__links">
-          <a href="mailto:info@ips-service.com?subject=Beratungsgespr%C3%A4ch%20Dachfl%C3%A4chen%20OS">Beratungsgespräch buchen</a>
-          <a href="mailto:info@ips-service.com">info@ips-service.com</a>
-          <a href="tel:+4917682116621">+49 176 82116621</a>
+          <a href="mailto:info@dachflaechen-os.de?subject=Beratungsgespr%C3%A4ch%20Dachfl%C3%A4chen%20OS">Beratungsgespräch buchen</a>
+          <a href="mailto:info@dachflaechen-os.de">info@dachflaechen-os.de</a>
         </div>
       </div>
     </div>

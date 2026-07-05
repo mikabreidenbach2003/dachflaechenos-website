@@ -5,10 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AGB — Dachflächen OS</title>
 <meta name="description" content="Allgemeine Geschäftsbedingungen von Dachflächen OS (I.P.S Service GmbH).">
-<meta name="robots" content="noindex, follow">
+<meta name="robots" content="index, follow">
 <meta name="theme-color" content="#0b1628">
 <link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/playfair-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
 <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -34,15 +40,138 @@
   <div class="container legal__body">
     <a class="legal__back" href="index.html"><span aria-hidden="true">←</span> Zurück zur Startseite</a>
     <h1 class="legal__title">Allgemeine Geschäftsbedingungen</h1>
-    <p class="legal__intro"><strong>DachflächenOS</strong> — ein Angebot der I.P.S Service GmbH</p>
+    <p class="legal__intro"><strong>DachflächenOS</strong> — ein Angebot der I.P.S Service GmbH · <a href="https://dachflaechen-os.de">https://dachflaechen-os.de</a><br>Stand: 4. Juli 2026</p>
 
+    <h2>§ 1 Geltungsbereich, Vertragspartner, Unternehmereigenschaft</h2>
+    <p>(1) Diese Allgemeinen Geschäftsbedingungen gelten für sämtliche Verträge über die Software „DachflächenOS", damit verbundene Abonnements, Zusatzleistungen und sonstige Leistungen zwischen der</p>
     <div class="legal__card">
-      <p><strong>Diese Seite befindet sich in Vorbereitung.</strong></p>
-      <p style="margin-top:12px">Die Allgemeinen Geschäftsbedingungen für Dachflächen OS werden derzeit erstellt und in Kürze an dieser Stelle veröffentlicht. Bis dahin gelten für alle Bestellungen die im jeweiligen Angebot bzw. im Bestellprozess genannten Konditionen.</p>
-      <p style="margin-top:12px">Bei Fragen zu Vertrag, Lizenz oder Bestellung erreichst du uns jederzeit unter <a href="mailto:info@ips-service.com">info@ips-service.com</a> oder telefonisch unter <a href="tel:+4917682116621">+49 176 82116621</a>.</p>
+      <p>
+        I.P.S Service GmbH, Wendenstraße 435, 20539 Hamburg,<br>
+        eingetragen im Handelsregister des Amtsgerichts Hamburg unter HRB 180424,<br>
+        vertreten durch den Geschäftsführer Abdusselam Solmaz<br>
+        (nachfolgend „Anbieter")
+      </p>
     </div>
+    <p>und dem Kunden (nachfolgend „Kunde").</p>
+    <p>(2) Das Angebot des Anbieters richtet sich <strong>ausschließlich an Unternehmer</strong> im Sinne des § 14 BGB, juristische Personen des öffentlichen Rechts und öffentlich-rechtliche Sondervermögen. Mit der Bestellung bestätigt der Kunde, dass er den Vertrag in Ausübung seiner gewerblichen oder selbständigen beruflichen Tätigkeit abschließt. Ein Vertragsschluss mit Verbrauchern ist nicht vorgesehen.</p>
+    <p>(3) Es gelten ausschließlich diese AGB. Abweichende, entgegenstehende oder ergänzende Geschäftsbedingungen des Kunden werden nicht Vertragsbestandteil, es sei denn, der Anbieter hat ihrer Geltung ausdrücklich in Textform zugestimmt.</p>
+    <p>(4) Maßgeblich ist die bei Vertragsschluss gültige Fassung dieser AGB.</p>
 
-    <p>Die für dich ebenfalls relevanten Informationen zum Datenschutz findest du in unserer <a href="datenschutz.html">Datenschutzerklärung</a>, die Anbieterkennzeichnung im <a href="impressum.html">Impressum</a>.</p>
+    <h2>§ 2 Begriffsbestimmungen</h2>
+    <ul>
+      <li><strong>Software:</strong> die Anwendung „DachflächenOS" in der jeweils erworbenen Ausprägung (Modus).</li>
+      <li><strong>Lokale Version (Self-Serve):</strong> die auf der eigenen Infrastruktur des Kunden installierte und betriebene Fassung der Software.</li>
+      <li><strong>Gehostetes Paket (Hosted):</strong> die im Auftrag des Kunden auf dessen eigenem Cloud-Konto eingerichtete und betriebene Fassung nebst laufender Betreuung (§ 10).</li>
+      <li><strong>Modus/Variante:</strong> die funktionalen Ausprägungen (u. a. „B2C", „B2B/Gewerbe", „Landwirtschaft/Agrar", „Kombi").</li>
+      <li><strong>Lizenzschlüssel:</strong> der zur Freischaltung der Software erforderliche, kryptografisch signierte Schlüssel.</li>
+      <li><strong>Add-ons/Zusatzleistungen:</strong> insbesondere Copy-/Setup-Leistungen (§ 11).</li>
+      <li><strong>Abonnement:</strong> wiederkehrend abgerechnete Leistungen (§ 7), insbesondere das Hosting im gehosteten Paket sowie das Copy-Refresh-Abo.</li>
+    </ul>
+
+    <h2>§ 3 Leistungsbeschreibung und Funktionsumfang</h2>
+    <p>(1) DachflächenOS unterstützt Solarbetriebe bei der Identifikation und Vorqualifizierung potenziell für Photovoltaik geeigneter Dachflächen. Die Software ermittelt auf Grundlage öffentlich verfügbarer Geo-, Solar- und Branchendaten (u. a. über Programmierschnittstellen von Google) mögliche Objekte, berechnet <strong>Schätz- und Näherungswerte</strong> (etwa nutzbare Fläche, installierbare Leistung in kWp, potenzielle Erträge) sowie einen Bewertungs-Score.</p>
+    <p>(2) Der maßgebliche Funktionsumfang ergibt sich aus der Produktbeschreibung des jeweils erworbenen Modus zum Zeitpunkt der Bestellung. Insbesondere gilt:</p>
+    <ul>
+      <li>Ertrags-, Flächen- und Wirtschaftlichkeitswerte sind <strong>Schätzungen</strong> und stellen <strong>keine zugesicherte Eigenschaft</strong> dar. Sie ersetzen keine fachliche Planung, kein Aufmaß und keine wirtschaftliche Prüfung im Einzelfall.</li>
+      <li>Im gewerblichen und landwirtschaftlichen Modus reichert die Software Objekte um <strong>öffentlich verfügbare</strong> Unternehmensdaten (z. B. Web, Telefon, Rechtsform) an und erzeugt Entwürfe von Anschreiben bzw. Nachrichtensequenzen.</li>
+      <li>Die Software <strong>versendet selbst keine Nachrichten/E-Mails</strong>. Ein etwaiger Versand erfolgt ausschließlich über die eigene Infrastruktur und auf Veranlassung des Kunden (§ 4).</li>
+      <li>Eine Anreicherung um <strong>personenbezogene Kontaktdaten einzelner Personen</strong> (z. B. Namen oder persönliche E-Mail-Adressen von Entscheidungsträgern) wird <strong>nicht zugesichert</strong> und durch die Software nicht bereitgestellt.</li>
+      <li>Im Modus „B2C" werden ausschließlich aggregierte, gebiets- bzw. adressbezogene Auswertungen ohne personenbezogene Daten erzeugt (z. B. Revier-/Heatmap-, Postwurf- und Routenplanungsansichten).</li>
+    </ul>
+    <p>(3) Die Ergebnisse hängen von Verfügbarkeit, Umfang und Qualität der Daten von Drittanbietern ab. Der Anbieter übernimmt <strong>keine Gewähr für Vollständigkeit, Richtigkeit oder Aktualität</strong> der Ergebnisse. In dünn besiedelten Regionen können trotz tatsächlich vorhandener Objekte keine oder nur wenige Treffer geliefert werden; dies ist eine bekannte technische Grenze der zugrunde liegenden Datendienste und stellt keinen Mangel dar.</p>
+    <p>(4) Der Anbieter schuldet die Bereitstellung der Software mit dem beschriebenen Funktionsumfang, <strong>nicht</strong> jedoch einen bestimmten wirtschaftlichen Erfolg, eine bestimmte Anzahl oder Qualität von Kontakten/„Leads" oder das Zustandekommen von Geschäftsabschlüssen des Kunden.</p>
+
+    <h2>§ 4 Mitwirkungspflichten und Eigenleistungen des Kunden</h2>
+    <p>(1) <strong>Eigene Schnittstellen-Zugänge.</strong> Der Betrieb der Software setzt voraus, dass der Kunde eigene, in der Regel kostenpflichtige Zugänge zu Drittdiensten (insbesondere Google-Cloud-Dienste wie Solar-, Places- und Geocoding-Schnittstellen) bereitstellt, konfiguriert und deren Nutzungsbedingungen akzeptiert. Der Kunde trägt die hierfür anfallenden Kosten und Kontingente. Der Anbieter stellt diese Drittdienste nicht bereit und haftet nicht für deren Verfügbarkeit, Konditionen, Änderung, Beschränkung oder Einstellung.</p>
+    <p>(2) <strong>Systemvoraussetzungen und Datensicherung.</strong> Der Kunde stellt die für den Betrieb der lokalen Version erforderliche Systemumgebung bereit. Die Sicherung seiner Daten obliegt dem Kunden.</p>
+    <p>(3) <strong>Versandinfrastruktur.</strong> Soweit der Kunde erzeugte Anschreiben/Sequenzen versenden möchte, hält er hierfür eine eigene Versand-/Zustellinfrastruktur vor und ist für deren rechtskonformen Einsatz allein verantwortlich (§ 12).</p>
+    <p>(4) Kommt der Kunde erforderlichen Mitwirkungshandlungen nicht nach, ist der Anbieter für hieraus resultierende Leistungshindernisse nicht verantwortlich.</p>
+
+    <h2>§ 5 Vertragsschluss</h2>
+    <p>(1) Die Darstellung der Produkte auf der Website stellt kein bindendes Angebot dar, sondern eine Aufforderung zur Abgabe eines Angebots.</p>
+    <p>(2) Mit Abschluss des Bestellvorgangs über den vom Anbieter eingesetzten Zahlungsprozess (Stripe) gibt der Kunde ein verbindliches Angebot ab. Der Vertrag kommt mit der Auftrags-/Zahlungsbestätigung des Anbieters, spätestens mit der Bereitstellung des Lizenzschlüssels bzw. der Leistung zustande.</p>
+    <p>(3) Der Vertragstext wird vom Anbieter gespeichert. Der Kunde erhält die Bestell- und Vertragsdaten per E-Mail. Vertragssprache ist Deutsch.</p>
+
+    <h2>§ 6 Preise, Zahlung, Steuern</h2>
+    <p>(1) Es gelten die zum Bestellzeitpunkt im Angebot ausgewiesenen Preise. Alle Preise verstehen sich <strong>netto zzgl. der jeweils gesetzlichen Umsatzsteuer</strong>, sofern diese anfällt.</p>
+    <p>(2) Die Umsatzsteuer wird über den Zahlungsdienstleister (Stripe Tax) ermittelt und ausgewiesen. Bei innergemeinschaftlichen Leistungen an Unternehmer mit gültiger USt-IdNr. kann das Reverse-Charge-Verfahren zur Anwendung kommen; der Kunde ist verpflichtet, eine gültige USt-IdNr. anzugeben, soweit dies erforderlich ist.</p>
+    <p>(3) Die Zahlung erfolgt über den Zahlungsdienstleister Stripe mit den dort verfügbaren Zahlungsarten. Einmalentgelte sind mit Vertragsschluss sofort fällig. Abonnemententgelte werden im Voraus für den jeweiligen Abrechnungszeitraum fällig (§ 7).</p>
+    <p>(4) Gerät der Kunde in Zahlungsverzug, gelten die gesetzlichen Regelungen. Der Anbieter ist berechtigt, die Bereitstellung bzw. die Erneuerung des Lizenzschlüssels bis zum vollständigen Zahlungseingang auszusetzen (§ 7 Abs. 4).</p>
+
+    <h2>§ 7 Abonnements (Hosting, Copy-Refresh-Abo)</h2>
+    <p>(1) Bestimmte Leistungen werden als Abonnement mit wiederkehrender Abrechnung erbracht, insbesondere das Hosting im gehosteten Paket sowie das Copy-Refresh-Abo. Der jeweilige Abrechnungszeitraum (i. d. R. monatlich) ergibt sich aus dem Angebot.</p>
+    <p>(2) Das Abonnement verlängert sich automatisch um den jeweiligen Abrechnungszeitraum, sofern es nicht fristgerecht gekündigt wird.</p>
+    <p>(3) Beide Parteien können das Abonnement mit einer Frist von <strong>14 Tagen</strong> zum Ende des jeweiligen Abrechnungszeitraums in Textform kündigen. Wird nicht fristgerecht gekündigt, verlängert sich das Abonnement gemäß Absatz 2. Das Recht zur außerordentlichen Kündigung aus wichtigem Grund bleibt unberührt.</p>
+    <p>(4) <strong>Wirkung bei Beendigung/Zahlungsausfall.</strong> Im gehosteten Paket wird die Nutzbarkeit der Software über einen befristeten, regelmäßig zu erneuernden Lizenzschlüssel gesteuert. Endet das Abonnement oder bleibt eine fällige Zahlung aus, wird der Lizenzschlüssel nicht erneuert; die Nutzung der Software ist nach Ablauf des zuletzt gültigen Schlüssels nicht mehr möglich. Ein Anspruch auf Fortbestand der Nutzbarkeit über den bezahlten Zeitraum hinaus besteht nicht.</p>
+
+    <h2>§ 8 Bereitstellung / Lieferung</h2>
+    <p>(1) Die Leistungen werden digital erbracht. Nach Zahlungseingang stellt der Anbieter dem Kunden den Lizenzschlüssel sowie den Zugang zum Download bzw. Kundenbereich bereit (Zustellung per E-Mail und/oder Portal).</p>
+    <p>(2) Die Bereitstellung erfolgt regelmäßig unverzüglich nach Vertragsschluss und Zahlungseingang.</p>
+    <p>(3) Beim gehosteten Paket erfolgt die Einrichtung im Rahmen eines Onboardings nach gesonderter Abstimmung (§ 10).</p>
+
+    <h2>§ 9 Nutzungsrechte und Lizenz</h2>
+    <p>(1) Der Anbieter räumt dem Kunden mit vollständiger Zahlung ein <strong>einfaches (nicht ausschließliches), nicht übertragbares</strong> Recht ein, die Software im eigenen Geschäftsbetrieb im vertraglich vereinbarten Umfang und Modus zu nutzen. Für die lokale Version (Self-Serve) gilt das Nutzungsrecht <strong>zeitlich unbefristet</strong>; für das gehostete Paket gilt es für die Dauer des Abonnements (§ 7).</p>
+    <p>(2) Dem Kunden ist insbesondere untersagt:</p>
+    <ul>
+      <li>a) die Software oder den Lizenzschlüssel Dritten zugänglich zu machen, weiterzugeben, zu vermieten, zu verkaufen, zu verleihen oder zu unterlizenzieren;</li>
+      <li>b) die Software über den vertragsgemäßen Gebrauch hinaus zu vervielfältigen;</li>
+      <li>c) den Lizenzmechanismus (die Schlüsselprüfung/das Freischalt-Gate) zu umgehen, zu entfernen, zu verändern oder unwirksam zu machen;</li>
+      <li>d) die Software zu dekompilieren, zurückzuentwickeln oder zu disassemblieren, soweit dies nicht nach zwingendem Recht (insbesondere § 69e UrhG) gestattet ist, sowie die Software zur Entwicklung eines konkurrierenden Produkts zu verwenden;</li>
+      <li>e) Urheberrechts-, Marken- oder sonstige Schutz- oder Herkunftshinweise zu entfernen oder zu verändern.</li>
+    </ul>
+    <p>(3) Die Software und die zugrunde liegenden Inhalte (einschließlich Quelltexten) sind urheberrechtlich geschützt und stellen Geschäftsgeheimnisse des Anbieters dar. Der Kunde behandelt sie vertraulich.</p>
+    <p>(4) Bei einem erheblichen oder wiederholten Verstoß gegen Absatz 2 ist der Anbieter berechtigt, den Lizenzschlüssel zu sperren und den Vertrag außerordentlich zu kündigen. Weitergehende Ansprüche (insbesondere auf Unterlassung und Schadensersatz) bleiben unberührt.</p>
+
+    <h2>§ 10 Besondere Bedingungen für das gehostete Paket (Hosted)</h2>
+    <p>(1) Im gehosteten Paket richtet der Anbieter die Software <strong>auf dem eigenen Cloud-Konto des Kunden</strong> ein und betreut deren Betrieb (u. a. Einspielen von Fehlerbehebungen). Der Kunde bleibt Inhaber seines Cloud-Kontos und seiner Schnittstellen-Zugänge.</p>
+    <p>(2) Soweit der Anbieter dabei personenbezogene Daten im Auftrag des Kunden verarbeitet, ist der Kunde Verantwortlicher und der Anbieter Auftragsverarbeiter. Vor Bereitstellung schließen die Parteien einen <strong>Vertrag zur Auftragsverarbeitung (Art. 28 DSGVO)</strong>; dieser geht dieser AGB in datenschutzrechtlichen Fragen vor.</p>
+    <p>(3) Der Anbieter schuldet keine bestimmte Verfügbarkeit (kein Service-Level), sofern nicht gesondert vereinbart. Wartungs-, Anpassungs- und Ausfallzeiten sowie Abhängigkeiten von Drittdiensten (§ 4) bleiben vorbehalten.</p>
+    <p>(4) Die Nutzbarkeit wird über einen befristeten, regelmäßig zu erneuernden Lizenzschlüssel gesteuert (§ 7 Abs. 4).</p>
+
+    <h2>§ 11 Copy- und Setup-Leistungen (Zusatzleistungen)</h2>
+    <p>(1) Der Anbieter kann als Zusatzleistung das Erstellen von Anschreiben/Sequenzen („Copy") sowie die Einrichtung von Versandlogik auf dem Konto des Kunden („Setup") anbieten.</p>
+    <p>(2) Der Anbieter erstellt bzw. richtet ein; <strong>er versendet keine Nachrichten</strong>. Beim Kunden verbleiben stets: (i) die Inhaberschaft des Versand-/Mailkontos, (ii) die Auswahl der Empfänger, (iii) die Auslösung des Versands und (iv) die inhaltliche Freigabe. Der Kunde ist allein für den rechtskonformen Einsatz verantwortlich (§ 12).</p>
+
+    <h2>§ 12 Rechtskonforme Nutzung, Verantwortung des Kunden, Freistellung</h2>
+    <p>(1) Der Kunde nutzt die Software und deren Ergebnisse in eigener Verantwortung und unter Beachtung der jeweils geltenden Gesetze, insbesondere des Datenschutzrechts (DSGVO/BDSG) und des Wettbewerbsrechts (insbesondere § 7 UWG betreffend unzumutbare Belästigung durch Werbung).</p>
+    <p>(2) Hinsichtlich der mit der Software erzeugten oder verarbeiteten Daten ist der Kunde <strong>Verantwortlicher</strong> im Sinne von Art. 4 Nr. 7 DSGVO. Er entscheidet allein über die Auswahl der Empfänger, die Zulässigkeit einer Ansprache sowie den Umgang mit den Ergebnissen. Der Anbieter erhält diese Daten bei der lokalen Version nicht und hat keinen Zugriff darauf.</p>
+    <p>(3) Der Kunde stellt den Anbieter von allen Ansprüchen Dritter frei, die aus einer rechtswidrigen, vertrags- oder gesetzeswidrigen Nutzung der Software oder ihrer Ergebnisse durch den Kunden resultieren, einschließlich angemessener Kosten der Rechtsverteidigung. Dies gilt nicht, soweit der Kunde die zugrunde liegende Rechtsverletzung nicht zu vertreten hat.</p>
+
+    <h2>§ 13 Datenschutz</h2>
+    <p>Einzelheiten zur Verarbeitung personenbezogener Daten durch den Anbieter ergeben sich aus der Datenschutzerklärung (<a href="https://dachflaechen-os.de/datenschutz">https://dachflaechen-os.de/datenschutz</a>). Für das gehostete Paket gilt ergänzend der Vertrag zur Auftragsverarbeitung (§ 10 Abs. 2).</p>
+
+    <h2>§ 14 Gewährleistung / Mängelrechte</h2>
+    <p>(1) Es gelten die gesetzlichen Mängelrechte mit den nachfolgenden Maßgaben.</p>
+    <p>(2) Der Anbieter leistet Gewähr dafür, dass die Software bei Bereitstellung im Wesentlichen der zum Bestellzeitpunkt gültigen Leistungsbeschreibung (§ 3) entspricht. Eine unerhebliche Abweichung begründet keinen Mangel. Kein Mangel liegt insbesondere vor bei Beeinträchtigungen, die auf der Systemumgebung des Kunden, unsachgemäßer Nutzung, eigenmächtigen Änderungen, fehlenden Mitwirkungshandlungen (§ 4) oder auf Verfügbarkeit, Umfang oder Änderungen von Drittdiensten (§ 4 Abs. 1) beruhen.</p>
+    <p>(3) Bei einem Mangel erfolgt die Gewährleistung zunächst durch Nacherfüllung (Bereitstellung einer Aktualisierung/Fehlerbehebung oder erneute Bereitstellung). Schlägt die Nacherfüllung fehl, stehen dem Kunden die gesetzlichen Rechte zu.</p>
+    <p>(4) Die Verjährungsfrist für Mängelansprüche gegenüber Unternehmern beträgt <strong>zwölf (12) Monate</strong> ab Bereitstellung. Dies gilt nicht für Schadensersatzansprüche nach § 16 Abs. 1 sowie in Fällen der Arglist.</p>
+
+    <h2>§ 15 Verfügbarkeit, Support, Aktualisierungen</h2>
+    <p>(1) Die lokale Version läuft auf der Infrastruktur des Kunden; eine bestimmte Verfügbarkeit schuldet der Anbieter insoweit nicht.</p>
+    <p>(2) Support und Aktualisierungen werden im jeweils angebotenen Umfang erbracht. Für das gehostete Paket gilt § 10.</p>
+    <p>(3) Der Anbieter ist berechtigt, die Software weiterzuentwickeln und anzupassen, soweit dies den vertragsgemäßen Gebrauch nicht wesentlich beeinträchtigt (z. B. zur Fehlerbehebung, aus Gründen der Sicherheit oder aufgrund geänderter Drittdienste).</p>
+
+    <h2>§ 16 Haftung</h2>
+    <p>(1) Der Anbieter haftet unbeschränkt für Vorsatz und grobe Fahrlässigkeit, für Schäden aus der Verletzung des Lebens, des Körpers oder der Gesundheit, im Rahmen einer übernommenen Garantie sowie nach dem Produkthaftungsgesetz.</p>
+    <p>(2) Bei einfacher Fahrlässigkeit haftet der Anbieter nur bei Verletzung einer wesentlichen Vertragspflicht (Kardinalpflicht), deren Erfüllung die ordnungsgemäße Durchführung des Vertrags überhaupt erst ermöglicht und auf deren Einhaltung der Kunde regelmäßig vertrauen darf. In diesem Fall ist die Haftung auf den bei Vertragsschluss typischerweise vorhersehbaren Schaden begrenzt.</p>
+    <p>(3) Im Übrigen ist die Haftung ausgeschlossen. Der Anbieter haftet insbesondere nicht für entgangenen Gewinn, ausgebliebene Geschäftsabschlüsse, mittelbare Schäden sowie für Störungen, Kosten oder Ausfälle von Drittdiensten (§ 4 Abs. 1).</p>
+    <p>(4) Für den Verlust von Daten haftet der Anbieter nur bis zu dem Aufwand, der bei ordnungsgemäßer und regelmäßiger Datensicherung durch den Kunden zur Wiederherstellung erforderlich gewesen wäre.</p>
+    <p>(5) Die vorstehenden Haftungsbeschränkungen gelten auch zugunsten der Erfüllungsgehilfen und gesetzlichen Vertreter des Anbieters.</p>
+
+    <h2>§ 17 Empfehlungsprogramm</h2>
+    <p>Soweit der Anbieter ein Empfehlungsprogramm anbietet, gelten hierfür die jeweils gesondert bereitgestellten Teilnahmebedingungen. Prämien werden erst nach Ablauf etwaiger Rückgabe- bzw. Rückabwicklungsfristen ausgezahlt; bei Rückabwicklung des vermittelten Kaufs entfällt der Prämienanspruch.</p>
+
+    <h2>§ 18 Aufrechnung und Zurückbehaltung</h2>
+    <p>Der Kunde kann nur mit unbestrittenen oder rechtskräftig festgestellten Forderungen aufrechnen. Ein Zurückbehaltungsrecht steht ihm nur wegen Ansprüchen aus demselben Vertragsverhältnis zu.</p>
+
+    <h2>§ 19 Änderungen dieser AGB</h2>
+    <p>Der Anbieter kann diese AGB mit Wirkung für die Zukunft ändern, soweit dies zur Anpassung an eine geänderte Rechtslage, höchstrichterliche Rechtsprechung oder geänderte tatsächliche Umstände erforderlich ist und den Kunden nicht unangemessen benachteiligt. Der Anbieter informiert den Kunden über Änderungen in Textform. Für laufende Dauerschuldverhältnisse gelten die geänderten Bedingungen nur, wenn der Kunde nicht innerhalb einer angemessenen Frist widerspricht; auf dieses Widerspruchsrecht und die Bedeutung des Schweigens wird gesondert hingewiesen.</p>
+
+    <h2>§ 20 Schlussbestimmungen</h2>
+    <p>(1) Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts (CISG).</p>
+    <p>(2) Ausschließlicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang mit diesem Vertragsverhältnis ist — soweit der Kunde Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen ist — <strong>Hamburg</strong>. Der Anbieter ist berechtigt, auch am allgemeinen Gerichtsstand des Kunden zu klagen.</p>
+    <p>(3) Änderungen und Ergänzungen des Vertrags bedürfen der Textform.</p>
+    <p>(4) Sollten einzelne Bestimmungen dieser AGB unwirksam sein oder werden, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.</p>
   </div>
 </main>
 
@@ -72,8 +201,7 @@
       <div>
         <div class="footer__head">Kontakt</div>
         <div class="footer__links">
-          <a href="mailto:info@ips-service.com">info@ips-service.com</a>
-          <a href="tel:+4917682116621">+49 176 82116621</a>
+          <a href="mailto:info@dachflaechen-os.de">info@dachflaechen-os.de</a>
         </div>
       </div>
     </div>
